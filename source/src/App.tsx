@@ -1,31 +1,80 @@
 import React from 'react';
-import { Site, Cfg } from './common';
-import room from './photos/dr.jpg';
+import pinard from './assets/pinard.jpg';
 
-const cfg: Cfg = {
-  theme: { bg: '#fff6f4', ink: '#3a1a22', ink2: '#7a5560', a: '#d45a78', a2: '#f6b7a6', soft: '#fde8e6', card: '#ffffff', line: '#3a1a2218', r: '30px', onA: '#fff', head: '"Noto Naskh Arabic","Amiri","Traditional Arabic",serif' },
-  layout: 'split',
-  scene: { type: 'petals', count: 9 },
-  name: 'د. عنايات أحمد خضر',
-  role: 'استشاري النساء والتوليد',
-  kicker: 'عيادة النساء والتوليد، المهندسين',
-  intro: 'أعلى مستوى من متابعة الحمل وتطور نمو الجنين، بأحدث الأجهزة، وولادة بسيطة وعناية بعد الولادة في مستشفيات خاصة مناسبة.',
-  stats: [{ n: 'مباشرة', l: 'فوترة مباشرة للتأمين' }, { n: '٣', l: 'أرقام للتواصل' }, { n: 'المهندسين', l: 'أمام مطعم أسماك قدورة' }],
-  marquee: ['متابعة الحمل', 'نمو الجنين', 'الولادة', 'العناية بعد الولادة', 'متابعة التبويض', 'تأمين طبي'],
-  servicesTitle: 'رعاية المرأة',
-  services: [
-    { t: 'متابعة الحمل', d: 'متابعة دقيقة لتطورات الحمل ونمو الجنين بأحدث الأجهزة.', tag: 'PREGNANCY CARE' },
-    { t: 'الولادة', d: 'ولادة آمنة وبسيطة في عدد من المستشفيات الخاصة المناسبة.', tag: 'DELIVERY' },
-    { t: 'العناية بعد الولادة', d: 'رعاية ومتابعة بعد الولادة للأم.', tag: 'POSTNATAL' },
-    { t: 'متابعة التبويض', d: 'متابعة التبويض ونصائح مميزة للحالات التي تحتاجها.', tag: 'OVULATION TRACKING' },
-    { t: 'التأمين الطبي', d: 'الفوترة المباشرة مع شركات التأمين.', tag: 'DIRECT BILLING' },
-  ],
-  photos: [{ src: room, alt: 'صالة انتظار العيادة كما في الموقع القديم' }],
-  about: { title: 'قبل الزيارة', lines: ['استشارية النساء والتوليد', 'أسئلة تهم الحامل قبل الحمل وأثناءه وبعد الولادة', 'مواعيد الكشف غير منشورة على الموقع القديم، فيرجى الحجز بالتليفون'] },
-  places: [{ t: 'العنوان', a: '٣٩ شارع جامعة الدول العربية، المهندسين، أمام مطعم أسماك قدورة' }],
-  hoursNote: 'مواعيد الكشف غير منشورة على الموقع القديم. احجز بالتليفون.',
-  contacts: [{ l: 'موبايل وواتساب', v: '0100 353 4646', href: 'tel:+201003534646' }, { l: 'أرضي', v: '3338 1569', href: 'tel:+20233381569' }, { l: 'أرضي ٢', v: '3762 0680', href: 'tel:+20237620680' }],
-  cta: { l: 'احجزي على واتساب', href: 'https://wa.me/201003534646?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF' },
-  sourceLine: 'تصميم عرض غير رسمي. البيانات والصورة من الموقع القديم للعيادة.',
-};
-export function App() { return <Site c={cfg} />; }
+const VERSE =
+  'الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا';
+
+const items = [
+  { t: 'متابعة الحمل', s: 'أعلى مستوى من متابعة الحمل وتطورات نمو الطفل، وأحدث الأجهزة.' },
+  { t: 'مستشفيات مجهزة للولادة', s: 'بأحدث الأجهزة والمعدات، والعناية بعد الولادة في عدد من المستشفيات الخاصة.' },
+  { t: 'أسئلة تهمك أثناء الحمل وبعده', s: 'كل ما يخص الحامل قبل وأثناء وبعد فترة الحمل.' },
+  { t: 'متابعة التبويض', s: 'ونصائح خاصة بها.' },
+];
+
+export function App() {
+  return (
+    <div className="page">
+      <header className="bar">
+        <div className="wrap bar-in">
+          <p className="bar-name">د. عنايات أحمد خضر</p>
+          <a className="bar-tel" href="tel:+201003534646" dir="ltr">0100 353 4646</a>
+        </div>
+      </header>
+
+      <section className="verse wrap">
+        <p className="v-text">﴿ {VERSE} ﴾</p>
+        <p className="v-ref">سورة الكهف — الآية ٤٦</p>
+      </section>
+
+      <section className="intro wrap">
+        <div className="intro-copy">
+          <h1 className="who">د. عنايات أحمد خضر</h1>
+          <p className="spec">استشاري النساء والتوليد</p>
+          <p className="welcome">نرحب بكم وأستفساراتكم على مدار الساعة.</p>
+          <p className="ins">الفوترة المباشرة للتأمين</p>
+        </div>
+        <figure className="obj">
+          <img src={pinard} alt="ثلاث سماعات توليد خشبية (بينار) على خلفية بيضاء." />
+          <figcaption>سماعات بينار خشبية لسماع نبض الجنين — صورة من ويكيميديا كومنز، رخصة CC0، وليست من العيادة.</figcaption>
+        </figure>
+      </section>
+
+      <section className="where wrap">
+        <div className="where-col">
+          <h2>العنوان</h2>
+          <p className="addr">٣٩ ش جامعة الدول العربية — المهندسين، أمام مطعم أسماك قدورة.</p>
+        </div>
+        <div className="where-col">
+          <h2>التليفون</h2>
+          <ul className="tels">
+            <li><a href="tel:+20233381569" dir="ltr">3338 1569</a></li>
+            <li><a href="tel:+20237620680" dir="ltr">3762 0680</a></li>
+            <li><a href="tel:+201003534646" dir="ltr">0100 353 4646</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="what wrap">
+        <div className="sec-head">
+          <h2>في العيادة</h2>
+          <p className="sec-note">كما ورد في موقع العيادة</p>
+        </div>
+        <ul className="items">
+          {items.map((i) => (
+            <li key={i.t}>
+              <p className="i-t">{i.t}</p>
+              <p className="i-s">{i.s}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <footer className="foot">
+        <div className="wrap foot-in">
+          <p className="f-name">د. عنايات أحمد خضر — النساء والتوليد، المهندسين</p>
+          <p className="f-note">صفحة عرض غير رسمية لتصميم مقترح، وليست الموقع الرسمي للعيادة. البيانات منقولة من موقع العيادة القديم.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
