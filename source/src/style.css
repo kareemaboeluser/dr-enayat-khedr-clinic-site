@@ -21,7 +21,7 @@ ul{list-style:none}
 .bar-tel{font-weight:600;font-size:15px;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--ink);padding-bottom:1px}
 
 .verse{padding-top:clamp(34px,6vw,76px);text-align:center}
-.v-block{position:relative;max-width:24ch;margin:0 auto}
+.v-block{position:relative;max-width:min(700px,100%);margin:0 auto}
 .v-open,.v-close{position:absolute;font-family:var(--disp);font-size:clamp(26px,3.2vw,38px);color:var(--teal);line-height:1}
 .v-open{top:-.35em;right:-1.15em}
 .v-close{bottom:-.55em;left:-1.15em}
