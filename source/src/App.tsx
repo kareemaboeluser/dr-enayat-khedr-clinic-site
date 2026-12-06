@@ -22,7 +22,11 @@ export function App() {
       </header>
 
       <section className="verse wrap">
-        <p className="v-text">﴿ {VERSE} ﴾</p>
+        <div className="v-block">
+          <span className="v-open" aria-hidden="true">﴿</span>
+          <p className="v-text">{VERSE}</p>
+          <span className="v-close" aria-hidden="true">﴾</span>
+        </div>
         <p className="v-ref">سورة الكهف — الآية ٤٦</p>
       </section>
 
