@@ -5,15 +5,16 @@ Clinic: د. عنايات أحمد خضر — النساء والتوليد، ا�
 Facts taken from the clinic's own site: https://enayatkhedr.weebly.com/
 
 ## Images
-- `assets/pinard-*.jpg` — three wooden Pinard horns (fetoscopes). Wikimedia Commons,
-  "Pinard horn.jpg", licence CC0 (public domain dedication). Cropped to 680×872.
-  Source: https://commons.wikimedia.org/wiki/File:Pinard_horn.jpg
-  It is a generic instrument photograph, not a photograph of the clinic or its doctor.
+None. This page is type only: no photograph of the doctor or clinic is published on
+the clinic's own site, and the studio photograph of instruments that was tried for
+this build was dropped because its white studio ground read as a pasted rectangle on
+the page's ivory paper.
 
 ## Fonts (self-hosted, OFL)
-- Amiri Quran 400 — verse setting.
+- Amiri Quran 400 — the verse.
 - IBM Plex Sans Arabic 400 / 600 — everything else.
 
 ## Not used
-No photograph of the doctor or the clinic is published on the clinic's site, so none is shown.
 No prices, opening hours, qualifications, reviews or statistics appear: the clinic publishes none.
+Two spelling corrections to the clinic's own wording: "استفساراتكم" (hamzat wasl, no hamza)
+and "استشاري" — corrected in the page copy, not marked as the clinic's.

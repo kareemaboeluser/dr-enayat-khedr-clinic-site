@@ -1,5 +1,4 @@
 import React from 'react';
-import pinard from './assets/pinard.jpg';
 
 const VERSE =
   'الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا';
@@ -34,13 +33,9 @@ export function App() {
         <div className="intro-copy">
           <h1 className="who">د. عنايات أحمد خضر</h1>
           <p className="spec">استشاري النساء والتوليد</p>
-          <p className="welcome">نرحب بكم وأستفساراتكم على مدار الساعة.</p>
+          <p className="welcome">نرحب بكم واستفساراتكم على مدار الساعة.</p>
           <p className="ins">الفوترة المباشرة للتأمين</p>
         </div>
-        <figure className="obj">
-          <img src={pinard} alt="ثلاث سماعات توليد خشبية (بينار) على خلفية بيضاء." />
-          <figcaption>سماعات بينار خشبية لسماع نبض الجنين — صورة من ويكيميديا كومنز، رخصة CC0، وليست من العيادة.</figcaption>
-        </figure>
       </section>
 
       <section className="where wrap">
