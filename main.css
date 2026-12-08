@@ -2,3 +2,5 @@
 
 /* qa-typo */
 .v-ref{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+h2{letter-spacing:normal!important}
